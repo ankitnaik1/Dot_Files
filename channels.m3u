@@ -114,6 +114,20 @@ https://jiotv.ankitn.duckdns.org/live/3095.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/412
 https://jiotv.ankitn.duckdns.org/live/mpd/412
 
+#EXTINF:-1 tvg-id="3154" tvg-name="Bloomberg Originals" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Bloomberg_Originals.png" tvg-language="English" tvg-type="Business" group-title="All", Bloomberg Originals
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3154?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3154?q=high
+
+#EXTINF:-1 tvg-id="3155" tvg-name="Bloomberg TV+" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Bloomberg_TV.png" tvg-language="English" tvg-type="Business" group-title="All", Bloomberg TV+
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3155?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3155?q=high
+
 #Music
 
 #EXTINF:-1 tvg-id="183" tvg-name="B4U Music" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/B4U_Music.png" tvg-language="Hindi" tvg-type="Music" group-title="All", B4U Music
@@ -190,8 +204,19 @@ https://jiotv.ankitn.duckdns.org/live/560.m3u8
 #EXTINF:-1 tvg-id="562" tvg-name="Travelxp HD Hindi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Travel_XP.png" tvg-language="Hindi" tvg-type="Lifestyle" group-title="All", Travelxp HD Hindi
 https://jiotv.ankitn.duckdns.org/live/562.m3u8
 
+#EXTINF:-1 tvg-id="3213" tvg-name="Gusto TV" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Gusto_TV.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Gusto TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3213?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3213?q=high
+
 #EXTINF:-1 tvg-id="1598" tvg-name="FTV HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/FTV_HD.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", FTV HD
-https://jiotv.ankitn.duckdns.org/live/1598.m3u8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1598?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/1598?q=high
 
 #EXTINF:-1 tvg-id="2031" tvg-name="Fashion India" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Fashion_India.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Fashion India
 https://jiotv.ankitn.duckdns.org/live/2031.m3u8
